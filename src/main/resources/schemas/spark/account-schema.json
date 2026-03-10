@@ -1,0 +1,209 @@
+{
+  "type": "struct",
+  "fields": [
+    {
+      "name": "BANK",
+      "type": "decimal(5,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "CUSTOMER_ID",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "BRANCH_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_TYPE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ACCOUNT_NUMBER",
+      "type": "decimal(14,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "TECHNICAL_FORM",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "CURRENCY",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "INSURANCE_DATE",
+      "type": "decimal(8,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_HOLDER",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "CARE_OF",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_STREET",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_POSTAL_CODE",
+      "type": "decimal(5,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_MUNICIPALITY",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_PROVINCE_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_LOCALITY",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_OFFICE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_MAILBOX",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "TERMINATION_REASON",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "RELATIONSHIP_NOTES",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_1",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_2",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_3",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_4",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_5",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_6",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_7",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STATUS_8",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "CENSUS_DATE",
+      "type": "decimal(8,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ROW_STATUS",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "VALIDITY_DATE",
+      "type": "decimal(8,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "VALIDITY_TIME",
+      "type": "decimal(12,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "EXECUTING_COMPANY",
+      "type": "decimal(5,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "EXECUTING_BRANCH",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "OPERATOR",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    }
+  ]
+}

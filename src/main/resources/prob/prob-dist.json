@@ -1,0 +1,4461 @@
+{
+  "customer": {
+    "fields": [
+      {
+        "name": "BANK",
+        "type": "DECIMAL",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 1
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "CUSTOMER_ID",
+        "type": "CHARACTER VARYING",
+        "cardinality": 6462696,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "CUSTOMER_ID",
+          "averageLength": 15.999999845265814,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "CUSTOMER_ID_TYPE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 43,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.005055611729019211": {
+              "type": "string",
+              "value": "BAFIL"
+            },
+            "0.14459049544994945": {
+              "type": "string",
+              "value": "CO   "
+            },
+            "0.14560161779575329": {
+              "type": "string",
+              "value": "COND "
+            },
+            "0.16683518705763398": {
+              "type": "string",
+              "value": "DI   "
+            },
+            "0.17087967644084934": {
+              "type": "string",
+              "value": "ENTE "
+            },
+            "0.18301314459049545": {
+              "type": "string",
+              "value": "FORCO"
+            },
+            "0.18604651162790697": {
+              "type": "string",
+              "value": "GDR  "
+            },
+            "0.18806875631951467": {
+              "type": "string",
+              "value": "MAND "
+            },
+            "0.4125379170879676": {
+              "type": "string",
+              "value": "NUC  "
+            },
+            "0.9464105156723963": {
+              "type": "string",
+              "value": "PF   "
+            },
+            "0.9504550050556116": {
+              "type": "string",
+              "value": "PFM  "
+            },
+            "0.9524772497472194": {
+              "type": "string",
+              "value": "PFO  "
+            },
+            "0.9848331648129424": {
+              "type": "string",
+              "value": "SOCAP"
+            },
+            "0.9908998988877654": {
+              "type": "string",
+              "value": "SOLIM"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "SOPER"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "BAFIL"
+        }
+      },
+      {
+        "name": "LEGAL_ENTITY_TYPE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 89,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.01119023397761953": {
+              "type": "string",
+              "value": "****      "
+            },
+            "0.012207527975584944": {
+              "type": "string",
+              "value": "ASS       "
+            },
+            "0.017293997965412002": {
+              "type": "string",
+              "value": "BAFIL     "
+            },
+            "0.15768056968463887": {
+              "type": "string",
+              "value": "CO        "
+            },
+            "0.15869786368260427": {
+              "type": "string",
+              "value": "COND      "
+            },
+            "0.18006103763987794": {
+              "type": "string",
+              "value": "DI        "
+            },
+            "0.18107833163784334": {
+              "type": "string",
+              "value": "ENSP      "
+            },
+            "0.18413021363173956": {
+              "type": "string",
+              "value": "GDR       "
+            },
+            "0.1861648016276704": {
+              "type": "string",
+              "value": "MAND      "
+            },
+            "0.41200406917599186": {
+              "type": "string",
+              "value": "NUC       "
+            },
+            "0.9491353001017293": {
+              "type": "string",
+              "value": "PF        "
+            },
+            "0.953204476093591": {
+              "type": "string",
+              "value": "PFM       "
+            },
+            "0.9552390640895219": {
+              "type": "string",
+              "value": "PFO       "
+            },
+            "0.9613428280773143": {
+              "type": "string",
+              "value": "SAS       "
+            },
+            "0.9623601220752798": {
+              "type": "string",
+              "value": "SCRL      "
+            },
+            "0.9694811800610376": {
+              "type": "string",
+              "value": "SNC       "
+            },
+            "0.9735503560528993": {
+              "type": "string",
+              "value": "SPA       "
+            },
+            "0.9989827060020345": {
+              "type": "string",
+              "value": "SRL       "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "SS        "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "****      "
+        }
+      },
+      {
+        "name": "INTERNAL_CONTROL",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.13813813813813813": {
+              "type": "string",
+              "value": "C"
+            },
+            "0.6756756756756757": {
+              "type": "string",
+              "value": "F"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "G"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "C"
+        }
+      },
+      {
+        "name": "LEAD_COMPANY",
+        "type": "DECIMAL",
+        "cardinality": 11,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.7925478348439073": {
+              "type": "decimal",
+              "value": 1
+            },
+            "0.8650553877139979": {
+              "type": "decimal",
+              "value": 23
+            },
+            "0.8721047331319234": {
+              "type": "decimal",
+              "value": 47
+            },
+            "0.8751258811681771": {
+              "type": "decimal",
+              "value": 52
+            },
+            "0.9295065458207452": {
+              "type": "decimal",
+              "value": 62
+            },
+            "0.9365558912386707": {
+              "type": "decimal",
+              "value": 67
+            },
+            "0.959718026183283": {
+              "type": "decimal",
+              "value": 71
+            },
+            "0.9778449144008057": {
+              "type": "decimal",
+              "value": 83
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 86
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "LEAD_BRANCH",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2332,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "LEAD_BRANCH",
+          "averageLength": 5.0,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "DATA_COMPLETENESS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.2652652652652653": {
+              "type": "string",
+              "value": "0"
+            },
+            "0.36536536536536535": {
+              "type": "string",
+              "value": "1"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "2"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "0"
+        }
+      },
+      {
+        "name": "MANAGER",
+        "type": "CHARACTER VARYING",
+        "cardinality": 16333,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "MANAGER",
+          "averageLength": 2.4875667987477668,
+          "inferredColumnCategory": "Gestore"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Gestore"
+        }
+      },
+      {
+        "name": "CUSTOMER_STATUS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.30330330330330335": {
+              "type": "string",
+              "value": "0"
+            },
+            "0.8098098098098099": {
+              "type": "string",
+              "value": "1"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "2"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "0"
+        }
+      },
+      {
+        "name": "HOLDER_NAME_A",
+        "type": "CHARACTER VARYING",
+        "cardinality": 15482,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "HOLDER_NAME_A",
+          "averageLength": 7.256168168826137,
+          "inferredColumnCategory": "Nome"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Nome"
+        }
+      },
+      {
+        "name": "HOLDER_NAME_B",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3500,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "HOLDER_NAME_B",
+          "averageLength": 3.619464848725671,
+          "inferredColumnCategory": "Nome"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Nome"
+        }
+      },
+      {
+        "name": "PSEUDONYM",
+        "type": "CHARACTER VARYING",
+        "cardinality": 124,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.9404641775983854": {
+              "type": "string",
+              "value": ""
+            },
+            "1.0": {
+              "type": "string",
+              "value": "Ralfamomeo"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "PRIMARY_STATE_DESC",
+        "type": "CHARACTER VARYING",
+        "cardinality": 157,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.467204843592331": {
+              "type": "string",
+              "value": ""
+            },
+            "0.4732593340060545": {
+              "type": "string",
+              "value": "ARABIA SAUDITA"
+            },
+            "0.47931382441977805": {
+              "type": "string",
+              "value": "BIELORUSSIA"
+            },
+            "0.4974772956609486": {
+              "type": "string",
+              "value": "BURKINA FASO"
+            },
+            "0.5005045408678104": {
+              "type": "string",
+              "value": "COREA DEL SUD"
+            },
+            "0.5075681130171544": {
+              "type": "string",
+              "value": "GUINEA-BISSAU"
+            },
+            "0.508577194752775": {
+              "type": "string",
+              "value": "ISOLE MARSHALL"
+            },
+            "0.5126135216952573": {
+              "type": "string",
+              "value": "ISOLE SALOMONE"
+            },
+            "0.992936427850656": {
+              "type": "string",
+              "value": "ITALIA"
+            },
+            "0.9959636730575177": {
+              "type": "string",
+              "value": "LUSSEMBURGO"
+            },
+            "0.9969727547931383": {
+              "type": "string",
+              "value": "PAESI BASSI"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "REGNO UNITO"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "PRIMARY_MUNICIPALITY_DESC",
+        "type": "CHARACTER VARYING",
+        "cardinality": 5826,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "PRIMARY_MUNICIPALITY_DESC",
+          "averageLength": 4.734870865038367,
+          "inferredColumnCategory": "City"
+        },
+        "sample": {
+          "type": "string",
+          "value": "City"
+        }
+      },
+      {
+        "name": "PROVINCE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 121,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.5666316894018886": {
+              "type": "string",
+              "value": ""
+            },
+            "0.5760755508919201": {
+              "type": "string",
+              "value": "AG"
+            },
+            "0.5834207764952779": {
+              "type": "string",
+              "value": "AL"
+            },
+            "0.5844700944386148": {
+              "type": "string",
+              "value": "AN"
+            },
+            "0.5918153200419726": {
+              "type": "string",
+              "value": "AO"
+            },
+            "0.5960125918153198": {
+              "type": "string",
+              "value": "AQ"
+            },
+            "0.5981112277019935": {
+              "type": "string",
+              "value": "AT"
+            },
+            "0.6023084994753408": {
+              "type": "string",
+              "value": "AV"
+            },
+            "0.6033578174186777": {
+              "type": "string",
+              "value": "BA"
+            },
+            "0.6295907660020985": {
+              "type": "string",
+              "value": "BG"
+            },
+            "0.6316894018887721": {
+              "type": "string",
+              "value": "BI"
+            },
+            "0.6358866736621195": {
+              "type": "string",
+              "value": "BL"
+            },
+            "0.6390346274921299": {
+              "type": "string",
+              "value": "BN"
+            },
+            "0.6421825813221405": {
+              "type": "string",
+              "value": "BO"
+            },
+            "0.6568730325288561": {
+              "type": "string",
+              "value": "BR"
+            },
+            "0.6998950682056662": {
+              "type": "string",
+              "value": "BS"
+            },
+            "0.7040923399790135": {
+              "type": "string",
+              "value": "BZ"
+            },
+            "0.7061909758656871": {
+              "type": "string",
+              "value": "CB"
+            },
+            "0.713536201469045": {
+              "type": "string",
+              "value": "CE"
+            },
+            "0.7177334732423923": {
+              "type": "string",
+              "value": "CH"
+            },
+            "0.7187827911857292": {
+              "type": "string",
+              "value": "CL"
+            },
+            "0.7345225603357817": {
+              "type": "string",
+              "value": "CN"
+            },
+            "0.7471143756558236": {
+              "type": "string",
+              "value": "CO"
+            },
+            "0.7492130115424973": {
+              "type": "string",
+              "value": "CR"
+            },
+            "0.7597061909758656": {
+              "type": "string",
+              "value": "CS"
+            },
+            "0.7628541448058761": {
+              "type": "string",
+              "value": "CT"
+            },
+            "0.7670514165792234": {
+              "type": "string",
+              "value": "CZ"
+            },
+            "0.7691500524658971": {
+              "type": "string",
+              "value": "FG"
+            },
+            "0.7806925498426022": {
+              "type": "string",
+              "value": "FM"
+            },
+            "0.7869884575026233": {
+              "type": "string",
+              "value": "FR"
+            },
+            "0.7901364113326337": {
+              "type": "string",
+              "value": "GE"
+            },
+            "0.7911857292759705": {
+              "type": "string",
+              "value": "GO"
+            },
+            "0.7932843651626442": {
+              "type": "string",
+              "value": "IM"
+            },
+            "0.7943336831059811": {
+              "type": "string",
+              "value": "IS"
+            },
+            "0.7964323189926547": {
+              "type": "string",
+              "value": "LC"
+            },
+            "0.7985309548793283": {
+              "type": "string",
+              "value": "LE"
+            },
+            "0.7995802728226652": {
+              "type": "string",
+              "value": "LI"
+            },
+            "0.800629590766002": {
+              "type": "string",
+              "value": "LO"
+            },
+            "0.8016789087093389": {
+              "type": "string",
+              "value": "LT"
+            },
+            "0.8027282266526756": {
+              "type": "string",
+              "value": "LU"
+            },
+            "0.8037775445960125": {
+              "type": "string",
+              "value": "MB"
+            },
+            "0.8142707240293808": {
+              "type": "string",
+              "value": "MC"
+            },
+            "0.8184679958027281": {
+              "type": "string",
+              "value": "ME"
+            },
+            "0.8247639034627491": {
+              "type": "string",
+              "value": "MI"
+            },
+            "0.8268625393494228": {
+              "type": "string",
+              "value": "MN"
+            },
+            "0.8279118572927596": {
+              "type": "string",
+              "value": "MO"
+            },
+            "0.8310598111227702": {
+              "type": "string",
+              "value": "MT"
+            },
+            "0.8342077649527806": {
+              "type": "string",
+              "value": "NA"
+            },
+            "0.8373557187827911": {
+              "type": "string",
+              "value": "NO"
+            },
+            "0.8415529905561384": {
+              "type": "string",
+              "value": "NU"
+            },
+            "0.8488982161594962": {
+              "type": "string",
+              "value": "PA"
+            },
+            "0.8530954879328436": {
+              "type": "string",
+              "value": "PD"
+            },
+            "0.8541448058761805": {
+              "type": "string",
+              "value": "PE"
+            },
+            "0.856243441762854": {
+              "type": "string",
+              "value": "PG"
+            },
+            "0.8593913955928646": {
+              "type": "string",
+              "value": "PI"
+            },
+            "0.8614900314795383": {
+              "type": "string",
+              "value": "PN"
+            },
+            "0.8656873032528856": {
+              "type": "string",
+              "value": "PU"
+            },
+            "0.881427072402938": {
+              "type": "string",
+              "value": "PV"
+            },
+            "0.8835257082896117": {
+              "type": "string",
+              "value": "PZ"
+            },
+            "0.8856243441762853": {
+              "type": "string",
+              "value": "RA"
+            },
+            "0.887722980062959": {
+              "type": "string",
+              "value": "RC"
+            },
+            "0.8908709338929696": {
+              "type": "string",
+              "value": "RE"
+            },
+            "0.89401888772298": {
+              "type": "string",
+              "value": "RI"
+            },
+            "0.912906610703043": {
+              "type": "string",
+              "value": "RM"
+            },
+            "0.9150052465897166": {
+              "type": "string",
+              "value": "RO"
+            },
+            "0.9202518363064008": {
+              "type": "string",
+              "value": "SA"
+            },
+            "0.9213011542497377": {
+              "type": "string",
+              "value": "SI"
+            },
+            "0.925498426023085": {
+              "type": "string",
+              "value": "SO"
+            },
+            "0.9265477439664218": {
+              "type": "string",
+              "value": "SP"
+            },
+            "0.9307450157397691": {
+              "type": "string",
+              "value": "SS"
+            },
+            "0.9317943336831059": {
+              "type": "string",
+              "value": "SV"
+            },
+            "0.9370409233997901": {
+              "type": "string",
+              "value": "TN"
+            },
+            "0.950682056663169": {
+              "type": "string",
+              "value": "TO"
+            },
+            "0.9548793284365162": {
+              "type": "string",
+              "value": "TP"
+            },
+            "0.9569779643231899": {
+              "type": "string",
+              "value": "TR"
+            },
+            "0.9611752360965372": {
+              "type": "string",
+              "value": "TV"
+            },
+            "0.9674711437565582": {
+              "type": "string",
+              "value": "UD"
+            },
+            "0.9716684155299056": {
+              "type": "string",
+              "value": "VA"
+            },
+            "0.9832109129066107": {
+              "type": "string",
+              "value": "VB"
+            },
+            "0.9884575026232949": {
+              "type": "string",
+              "value": "VC"
+            },
+            "0.9926547743966422": {
+              "type": "string",
+              "value": "VI"
+            },
+            "0.9947534102833159": {
+              "type": "string",
+              "value": "VR"
+            },
+            "0.9989506820566632": {
+              "type": "string",
+              "value": "VT"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "VV"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "PRIMARY_PROVINCE_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 129,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.5487932843651624": {
+              "type": "string",
+              "value": "   "
+            },
+            "0.5582371458551939": {
+              "type": "string",
+              "value": "AG "
+            },
+            "0.5655823714585517": {
+              "type": "string",
+              "value": "AL "
+            },
+            "0.5666316894018886": {
+              "type": "string",
+              "value": "AN "
+            },
+            "0.5739769150052464": {
+              "type": "string",
+              "value": "AO "
+            },
+            "0.5781741867785937": {
+              "type": "string",
+              "value": "AQ "
+            },
+            "0.5802728226652674": {
+              "type": "string",
+              "value": "AT "
+            },
+            "0.5844700944386148": {
+              "type": "string",
+              "value": "AV "
+            },
+            "0.5855194123819515": {
+              "type": "string",
+              "value": "BA "
+            },
+            "0.6117523609653723": {
+              "type": "string",
+              "value": "BG "
+            },
+            "0.613850996852046": {
+              "type": "string",
+              "value": "BI "
+            },
+            "0.6180482686253933": {
+              "type": "string",
+              "value": "BL "
+            },
+            "0.6211962224554038": {
+              "type": "string",
+              "value": "BN "
+            },
+            "0.6243441762854143": {
+              "type": "string",
+              "value": "BO "
+            },
+            "0.6390346274921299": {
+              "type": "string",
+              "value": "BR "
+            },
+            "0.6820566631689401": {
+              "type": "string",
+              "value": "BS "
+            },
+            "0.6862539349422874": {
+              "type": "string",
+              "value": "BZ "
+            },
+            "0.6883525708289611": {
+              "type": "string",
+              "value": "CB "
+            },
+            "0.6956977964323189": {
+              "type": "string",
+              "value": "CE "
+            },
+            "0.6998950682056662": {
+              "type": "string",
+              "value": "CH "
+            },
+            "0.700944386149003": {
+              "type": "string",
+              "value": "CL "
+            },
+            "0.7166841552990555": {
+              "type": "string",
+              "value": "CN "
+            },
+            "0.7303252885624343": {
+              "type": "string",
+              "value": "CO "
+            },
+            "0.732423924449108": {
+              "type": "string",
+              "value": "CR "
+            },
+            "0.7429171038824762": {
+              "type": "string",
+              "value": "CS "
+            },
+            "0.7460650577124868": {
+              "type": "string",
+              "value": "CT "
+            },
+            "0.750262329485834": {
+              "type": "string",
+              "value": "CZ "
+            },
+            "0.7523609653725077": {
+              "type": "string",
+              "value": "FG "
+            },
+            "0.7838405036726127": {
+              "type": "string",
+              "value": "FI "
+            },
+            "0.7953830010493178": {
+              "type": "string",
+              "value": "FM "
+            },
+            "0.8016789087093389": {
+              "type": "string",
+              "value": "FR "
+            },
+            "0.8048268625393493": {
+              "type": "string",
+              "value": "GE "
+            },
+            "0.8058761804826862": {
+              "type": "string",
+              "value": "GO "
+            },
+            "0.8079748163693599": {
+              "type": "string",
+              "value": "IM "
+            },
+            "0.8090241343126967": {
+              "type": "string",
+              "value": "IS "
+            },
+            "0.8111227701993703": {
+              "type": "string",
+              "value": "LC "
+            },
+            "0.813221406086044": {
+              "type": "string",
+              "value": "LE "
+            },
+            "0.8142707240293808": {
+              "type": "string",
+              "value": "LI "
+            },
+            "0.8153200419727177": {
+              "type": "string",
+              "value": "LO "
+            },
+            "0.8163693599160545": {
+              "type": "string",
+              "value": "LT "
+            },
+            "0.8174186778593913": {
+              "type": "string",
+              "value": "LU "
+            },
+            "0.8184679958027281": {
+              "type": "string",
+              "value": "MB "
+            },
+            "0.8289611752360965": {
+              "type": "string",
+              "value": "MC "
+            },
+            "0.8331584470094437": {
+              "type": "string",
+              "value": "ME "
+            },
+            "0.8394543546694647": {
+              "type": "string",
+              "value": "MI "
+            },
+            "0.8415529905561384": {
+              "type": "string",
+              "value": "MN "
+            },
+            "0.8426023084994753": {
+              "type": "string",
+              "value": "MO "
+            },
+            "0.8457502623294858": {
+              "type": "string",
+              "value": "MT "
+            },
+            "0.8488982161594962": {
+              "type": "string",
+              "value": "NA "
+            },
+            "0.8520461699895068": {
+              "type": "string",
+              "value": "NO "
+            },
+            "0.856243441762854": {
+              "type": "string",
+              "value": "NU "
+            },
+            "0.8646379853095487": {
+              "type": "string",
+              "value": "PA "
+            },
+            "0.8688352570828961": {
+              "type": "string",
+              "value": "PD "
+            },
+            "0.8698845750262328": {
+              "type": "string",
+              "value": "PE "
+            },
+            "0.8719832109129065": {
+              "type": "string",
+              "value": "PG "
+            },
+            "0.8751311647429171": {
+              "type": "string",
+              "value": "PI "
+            },
+            "0.8772298006295907": {
+              "type": "string",
+              "value": "PN "
+            },
+            "0.881427072402938": {
+              "type": "string",
+              "value": "PU "
+            },
+            "0.8971668415529905": {
+              "type": "string",
+              "value": "PV "
+            },
+            "0.8992654774396641": {
+              "type": "string",
+              "value": "PZ "
+            },
+            "0.9013641133263378": {
+              "type": "string",
+              "value": "RA "
+            },
+            "0.9034627492130115": {
+              "type": "string",
+              "value": "RC "
+            },
+            "0.9066107030430219": {
+              "type": "string",
+              "value": "RE "
+            },
+            "0.9097586568730325": {
+              "type": "string",
+              "value": "RI "
+            },
+            "0.912906610703043": {
+              "type": "string",
+              "value": "RM "
+            },
+            "0.9150052465897166": {
+              "type": "string",
+              "value": "RO "
+            },
+            "0.9202518363064008": {
+              "type": "string",
+              "value": "SA "
+            },
+            "0.9213011542497377": {
+              "type": "string",
+              "value": "SI "
+            },
+            "0.925498426023085": {
+              "type": "string",
+              "value": "SO "
+            },
+            "0.9265477439664218": {
+              "type": "string",
+              "value": "SP "
+            },
+            "0.9307450157397691": {
+              "type": "string",
+              "value": "SS "
+            },
+            "0.9317943336831059": {
+              "type": "string",
+              "value": "SV "
+            },
+            "0.9370409233997901": {
+              "type": "string",
+              "value": "TN "
+            },
+            "0.950682056663169": {
+              "type": "string",
+              "value": "TO "
+            },
+            "0.9548793284365162": {
+              "type": "string",
+              "value": "TP "
+            },
+            "0.9569779643231899": {
+              "type": "string",
+              "value": "TR "
+            },
+            "0.9611752360965372": {
+              "type": "string",
+              "value": "TV "
+            },
+            "0.9674711437565582": {
+              "type": "string",
+              "value": "UD "
+            },
+            "0.9716684155299056": {
+              "type": "string",
+              "value": "VA "
+            },
+            "0.9832109129066107": {
+              "type": "string",
+              "value": "VB "
+            },
+            "0.9884575026232949": {
+              "type": "string",
+              "value": "VC "
+            },
+            "0.9926547743966422": {
+              "type": "string",
+              "value": "VI "
+            },
+            "0.9947534102833159": {
+              "type": "string",
+              "value": "VR "
+            },
+            "0.9989506820566632": {
+              "type": "string",
+              "value": "VT "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "VV "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "   "
+        }
+      },
+      {
+        "name": "PRIMARY_STATE_CODE",
+        "type": "DECIMAL",
+        "cardinality": 253,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.0796540204240707E10,
+          "standardDeviation": 2.053387436210324E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -20271208519.97
+        }
+      },
+      {
+        "name": "PRIMARY_MUNICIPALITY_CODE",
+        "type": "DECIMAL",
+        "cardinality": 9200,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.074633581873487E10,
+          "standardDeviation": 2.0543368980079468E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -20340402141.42
+        }
+      },
+      {
+        "name": "PROVINCE_CODE_NUM",
+        "type": "DECIMAL",
+        "cardinality": 106,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.9868819374369324": {
+              "type": "decimal",
+              "value": 0
+            },
+            "0.9889001009081736": {
+              "type": "decimal",
+              "value": 38000000032
+            },
+            "0.9979818365287588": {
+              "type": "decimal",
+              "value": 38000000037
+            },
+            "0.9989909182643795": {
+              "type": "decimal",
+              "value": 38000000067
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 38000000090
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "PRIMARY_POSTAL_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 4,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "          "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "          "
+        }
+      },
+      {
+        "name": "CUSTOMER_REGISTRATION_DATE",
+        "type": "DECIMAL",
+        "cardinality": 43868,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 1.078123762410285E7,
+          "standardDeviation": 9784141.646000354
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -8787045.67
+        }
+      },
+      {
+        "name": "MEMBER_COUNT",
+        "type": "DECIMAL",
+        "cardinality": 45,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.8644578313253012": {
+              "type": "decimal",
+              "value": 0
+            },
+            "0.9799196787148594": {
+              "type": "decimal",
+              "value": 2
+            },
+            "0.9949799196787149": {
+              "type": "decimal",
+              "value": 3
+            },
+            "0.998995983935743": {
+              "type": "decimal",
+              "value": 4
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 5
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "GENDER",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.4624624624624624": {
+              "type": "string",
+              "value": " "
+            },
+            "0.7037037037037037": {
+              "type": "string",
+              "value": "F"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "M"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "JOINT_ACCOUNT_AUTO",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.6753507014028056": {
+              "type": "string",
+              "value": " "
+            },
+            "0.7535070140280561": {
+              "type": "string",
+              "value": "A"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "M"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "RESIDENT",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.05305305305305305": {
+              "type": "string",
+              "value": " "
+            },
+            "0.07607607607607607": {
+              "type": "string",
+              "value": "N"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "S"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "CUSTOMER_LANGUAGE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.37975951903807614": {
+              "type": "string",
+              "value": "     "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "IT   "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "     "
+        }
+      },
+      {
+        "name": "FLAG_A",
+        "type": "CHARACTER VARYING",
+        "cardinality": 10,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.9819277108433735": {
+              "type": "string",
+              "value": " "
+            },
+            "0.9869477911646586": {
+              "type": "string",
+              "value": "1"
+            },
+            "0.9879518072289156": {
+              "type": "string",
+              "value": "3"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "4"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "FLAG_B",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "FLAG_C",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "FLAG_D",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "FLAG_E",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "TERMINATION_REASON",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "  "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "  "
+        }
+      },
+      {
+        "name": "FORCED_DATA_FLAG",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.995995995995996": {
+              "type": "string",
+              "value": " "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "M"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "CENSUS_DATE",
+        "type": "DECIMAL",
+        "cardinality": 17247,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.000613446222536E7,
+          "standardDeviation": 157648.53558846493
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 19690837.39
+        }
+      },
+      {
+        "name": "END_DATE",
+        "type": "DECIMAL",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "VALIDITY_DATE",
+        "type": "DECIMAL",
+        "cardinality": 12817,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.015397277583782E7,
+          "standardDeviation": 57176.47500939525
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 20039619.83
+        }
+      },
+      {
+        "name": "VALIDITY_TIME",
+        "type": "DECIMAL",
+        "cardinality": 4247568,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 9.66681348819555E10,
+          "standardDeviation": 5.555052006014402E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -14432905238.33
+        }
+      },
+      {
+        "name": "ROW_STATUS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.004004004004004004": {
+              "type": "string",
+              "value": "0"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "2"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "0"
+        }
+      },
+      {
+        "name": "EXECUTING_COMPANY",
+        "type": "DECIMAL",
+        "cardinality": 8,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.9618856569709127": {
+              "type": "decimal",
+              "value": 1
+            },
+            "0.9809428284854563": {
+              "type": "decimal",
+              "value": 23
+            },
+            "0.9869608826479438": {
+              "type": "decimal",
+              "value": 52
+            },
+            "0.9989969909729187": {
+              "type": "decimal",
+              "value": 62
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 86
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "EXECUTING_BRANCH",
+        "type": "CHARACTER VARYING",
+        "cardinality": 7506,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "EXECUTING_BRANCH",
+          "averageLength": 4.9916250122240005,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "OPERATOR",
+        "type": "CHARACTER VARYING",
+        "cardinality": 67186,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "OPERATOR",
+          "averageLength": 10.852764233378762,
+          "inferredColumnCategory": "Operatore"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Operatore"
+        }
+      }
+    ],
+    "table": "EGAAAQL",
+    "name": "customer",
+    "customer": true
+  },
+  "account": {
+    "fields": [
+      {
+        "name": "BANK",
+        "type": "DECIMAL",
+        "cardinality": 7,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 1
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "CUSTOMER_ID",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2841187,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "CUSTOMER_ID",
+          "averageLength": 15.999990349163284,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "BRANCH_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3029,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "BRANCH_CODE",
+          "averageLength": 4.999999920241018,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "RELATIONSHIP_TYPE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 118,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.041194644696189484": {
+              "type": "string",
+              "value": "AG"
+            },
+            "0.16683831101956742": {
+              "type": "string",
+              "value": "AS"
+            },
+            "0.17095777548918636": {
+              "type": "string",
+              "value": "BN"
+            },
+            "0.17404737384140057": {
+              "type": "string",
+              "value": "BQ"
+            },
+            "0.1750772399588053": {
+              "type": "string",
+              "value": "CA"
+            },
+            "0.17610710607621005": {
+              "type": "string",
+              "value": "CE"
+            },
+            "0.1771369721936148": {
+              "type": "string",
+              "value": "CF"
+            },
+            "0.3069001029866117": {
+              "type": "string",
+              "value": "C1"
+            },
+            "0.3089598352214212": {
+              "type": "string",
+              "value": "DP"
+            },
+            "0.31101956745623066": {
+              "type": "string",
+              "value": "D1"
+            },
+            "0.3130792996910401": {
+              "type": "string",
+              "value": "EB"
+            },
+            "0.31410916580844483": {
+              "type": "string",
+              "value": "EP"
+            },
+            "0.3151390319258496": {
+              "type": "string",
+              "value": "FE"
+            },
+            "0.3635427394438722": {
+              "type": "string",
+              "value": "FK"
+            },
+            "0.3851699279093717": {
+              "type": "string",
+              "value": "FN"
+            },
+            "0.41812564366632327": {
+              "type": "string",
+              "value": "F1"
+            },
+            "0.43563336766220384": {
+              "type": "string",
+              "value": "KF"
+            },
+            "0.5447991761071059": {
+              "type": "string",
+              "value": "PK"
+            },
+            "0.5520082389289391": {
+              "type": "string",
+              "value": "PV"
+            },
+            "0.5674562306900102": {
+              "type": "string",
+              "value": "P1"
+            },
+            "0.5715756951596291": {
+              "type": "string",
+              "value": "TS"
+            },
+            "0.6138002059732234": {
+              "type": "string",
+              "value": "T1"
+            },
+            "0.6333676622039134": {
+              "type": "string",
+              "value": "T2"
+            },
+            "0.6343975283213181": {
+              "type": "string",
+              "value": "T3"
+            },
+            "0.6405767250257466": {
+              "type": "string",
+              "value": "V1"
+            },
+            "0.6498455200823892": {
+              "type": "string",
+              "value": "33"
+            },
+            "0.6508753861997939": {
+              "type": "string",
+              "value": "38"
+            },
+            "0.7054582904222451": {
+              "type": "string",
+              "value": "5A"
+            },
+            "0.752832131822863": {
+              "type": "string",
+              "value": "5D"
+            },
+            "0.7600411946446962": {
+              "type": "string",
+              "value": "5G"
+            },
+            "0.7909371781668383": {
+              "type": "string",
+              "value": "5P"
+            },
+            "0.7929969104016478": {
+              "type": "string",
+              "value": "5V"
+            },
+            "0.858908341915551": {
+              "type": "string",
+              "value": "58"
+            },
+            "0.8599382080329557": {
+              "type": "string",
+              "value": "82"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "83"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "AG"
+        }
+      },
+      {
+        "name": "ACCOUNT_NUMBER",
+        "type": "DECIMAL",
+        "cardinality": 11022391,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 4.6827431404883194E10,
+          "standardDeviation": 5.780051717270653E11
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -1109182912049.25
+        }
+      },
+      {
+        "name": "TECHNICAL_FORM",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2169,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "TECHNICAL_FORM",
+          "averageLength": 5.0,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "CURRENCY",
+        "type": "CHARACTER VARYING",
+        "cardinality": 62,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.7014028056112224": {
+              "type": "string",
+              "value": "   "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "EUR"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "   "
+        }
+      },
+      {
+        "name": "INSURANCE_DATE",
+        "type": "DECIMAL",
+        "cardinality": 10,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "RELATIONSHIP_HOLDER",
+        "type": "CHARACTER VARYING",
+        "cardinality": 6004,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "RELATIONSHIP_HOLDER",
+          "averageLength": 0.008356667487918308,
+          "inferredColumnCategory": "Nome"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Nome"
+        }
+      },
+      {
+        "name": "CARE_OF",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "RELATIONSHIP_STREET",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "RELATIONSHIP_POSTAL_CODE",
+        "type": "DECIMAL",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "RELATIONSHIP_MUNICIPALITY",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "RELATIONSHIP_PROVINCE_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "  "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "  "
+        }
+      },
+      {
+        "name": "RELATIONSHIP_LOCALITY",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "RELATIONSHIP_OFFICE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "       "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "       "
+        }
+      },
+      {
+        "name": "RELATIONSHIP_MAILBOX",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "   "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "   "
+        }
+      },
+      {
+        "name": "TERMINATION_REASON",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "  "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "  "
+        }
+      },
+      {
+        "name": "RELATIONSHIP_NOTES",
+        "type": "CHARACTER VARYING",
+        "cardinality": 512,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "RELATIONSHIP_NOTES",
+          "averageLength": 0.008514271234612398,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "STATUS_1",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.8768768768768769": {
+              "type": "string",
+              "value": " "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "S"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "STATUS_2",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "STATUS_3",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "STATUS_4",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "STATUS_5",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "STATUS_6",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "STATUS_7",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "STATUS_8",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "CENSUS_DATE",
+        "type": "DECIMAL",
+        "cardinality": 14802,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.013740625976208E7,
+          "standardDeviation": 146860.25293540113
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 19843685.75
+        }
+      },
+      {
+        "name": "ROW_STATUS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "0"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "0"
+        }
+      },
+      {
+        "name": "VALIDITY_DATE",
+        "type": "DECIMAL",
+        "cardinality": 13347,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.015053060933014E7,
+          "standardDeviation": 42679.22952824945
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 20065172.15
+        }
+      },
+      {
+        "name": "VALIDITY_TIME",
+        "type": "DECIMAL",
+        "cardinality": 10816710,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 1.0959019348690778E11,
+          "standardDeviation": 4.904621156816493E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 11497770350.58
+        }
+      },
+      {
+        "name": "EXECUTING_COMPANY",
+        "type": "DECIMAL",
+        "cardinality": 13,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.9296482412060301": {
+              "type": "decimal",
+              "value": 1
+            },
+            "0.9608040201005025": {
+              "type": "decimal",
+              "value": 23
+            },
+            "0.9628140703517588": {
+              "type": "decimal",
+              "value": 47
+            },
+            "0.9698492462311558": {
+              "type": "decimal",
+              "value": 52
+            },
+            "0.9758793969849247": {
+              "type": "decimal",
+              "value": 61
+            },
+            "0.9869346733668342": {
+              "type": "decimal",
+              "value": 62
+            },
+            "0.9899497487437185": {
+              "type": "decimal",
+              "value": 83
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 86
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "EXECUTING_BRANCH",
+        "type": "CHARACTER VARYING",
+        "cardinality": 8059,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "EXECUTING_BRANCH",
+          "averageLength": 4.999426612684724,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "OPERATOR",
+        "type": "CHARACTER VARYING",
+        "cardinality": 112877,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "OPERATOR",
+          "averageLength": 7.551864354219844,
+          "inferredColumnCategory": "Operatore"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Operatore"
+        }
+      }
+    ],
+    "table": "EGAAART",
+    "name": "account",
+    "customer": false
+  },
+  "address": {
+    "fields": [
+      {
+        "name": "BANK",
+        "type": "DECIMAL",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 1
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "CUSTOMER_ID",
+        "type": "CHARACTER VARYING",
+        "cardinality": 4980828,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "CUSTOMER_ID",
+          "averageLength": 16.0,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "ADDRESS_ID",
+        "type": "DECIMAL",
+        "cardinality": 5575661,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 1.425066109977049E13,
+          "standardDeviation": 2.5278434377798887E13
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -36306207655827.28
+        }
+      },
+      {
+        "name": "ADDRESS_TYPE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 6,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.009027081243731193": {
+              "type": "string",
+              "value": "ITCAI"
+            },
+            "0.10030090270812436": {
+              "type": "string",
+              "value": "ITCOR"
+            },
+            "0.10431293881644935": {
+              "type": "string",
+              "value": "ITPER"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "ITRES"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "ITCAI"
+        }
+      },
+      {
+        "name": "STREET_TYPE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "STREET_NAME",
+        "type": "CHARACTER VARYING",
+        "cardinality": 6187,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "STREET_NAME",
+          "averageLength": 17.252312859210342,
+          "inferredColumnCategory": "Address"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Address"
+        }
+      },
+      {
+        "name": "HISTORIC_HOUSE_NUMBER",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "HOUSE_NUMBER",
+        "type": "CHARACTER VARYING",
+        "cardinality": 95981,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "HOUSE_NUMBER",
+          "averageLength": 1.9532490472454385,
+          "inferredColumnCategory": "Civico"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Civico"
+        }
+      },
+      {
+        "name": "ADDRESS_COMPLEMENT",
+        "type": "CHARACTER VARYING",
+        "cardinality": 363,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "ADDRESS_COMPLEMENT",
+          "averageLength": 0.34141907717993253,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "POSTAL_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 7636,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "POSTAL_CODE",
+          "averageLength": 4.850096064338364,
+          "inferredColumnCategory": "CAP"
+        },
+        "sample": {
+          "type": "string",
+          "value": "CAP"
+        }
+      },
+      {
+        "name": "COUNTRY",
+        "type": "CHARACTER VARYING",
+        "cardinality": 491,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "COUNTRY",
+          "averageLength": 6.078107407030231,
+          "inferredColumnCategory": "Countrycode"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Countrycode"
+        }
+      },
+      {
+        "name": "FEDERAL_STATE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "REGION",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "PROVINCE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "MUNICIPALITY",
+        "type": "CHARACTER VARYING",
+        "cardinality": 92839,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "MUNICIPALITY",
+          "averageLength": 9.144431423903704,
+          "inferredColumnCategory": "Citycode"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Citycode"
+        }
+      },
+      {
+        "name": "DISTRICT_1",
+        "type": "CHARACTER VARYING",
+        "cardinality": 6821,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "DISTRICT_1",
+          "averageLength": 1.660788179388946,
+          "inferredColumnCategory": "Citycode"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Citycode"
+        }
+      },
+      {
+        "name": "DISTRICT_2",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "DISTRICT_3",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": ""
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "PROVINCE_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 125,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.03495762711864406": {
+              "type": "string",
+              "value": "   "
+            },
+            "0.040254237288135576": {
+              "type": "string",
+              "value": "AG "
+            },
+            "0.045550847457627094": {
+              "type": "string",
+              "value": "AL "
+            },
+            "0.04978813559322032": {
+              "type": "string",
+              "value": "AN "
+            },
+            "0.05190677966101693": {
+              "type": "string",
+              "value": "AO "
+            },
+            "0.05296610169491524": {
+              "type": "string",
+              "value": "AP "
+            },
+            "0.05402542372881354": {
+              "type": "string",
+              "value": "AQ "
+            },
+            "0.05508474576271185": {
+              "type": "string",
+              "value": "AR "
+            },
+            "0.057203389830508454": {
+              "type": "string",
+              "value": "AT "
+            },
+            "0.05826271186440676": {
+              "type": "string",
+              "value": "AV "
+            },
+            "0.06461864406779659": {
+              "type": "string",
+              "value": "BA "
+            },
+            "0.09322033898305082": {
+              "type": "string",
+              "value": "BG "
+            },
+            "0.09427966101694912": {
+              "type": "string",
+              "value": "BI "
+            },
+            "0.10063559322033895": {
+              "type": "string",
+              "value": "BL "
+            },
+            "0.12288135593220335": {
+              "type": "string",
+              "value": "BO "
+            },
+            "0.12394067796610167": {
+              "type": "string",
+              "value": "BR "
+            },
+            "0.1790254237288135": {
+              "type": "string",
+              "value": "BS "
+            },
+            "0.1811440677966101": {
+              "type": "string",
+              "value": "BT "
+            },
+            "0.1822033898305084": {
+              "type": "string",
+              "value": "BZ "
+            },
+            "0.18432203389830504": {
+              "type": "string",
+              "value": "CA "
+            },
+            "0.18644067796610164": {
+              "type": "string",
+              "value": "CB "
+            },
+            "0.18961864406779655": {
+              "type": "string",
+              "value": "CE "
+            },
+            "0.19067796610169485": {
+              "type": "string",
+              "value": "CH "
+            },
+            "0.19279661016949146": {
+              "type": "string",
+              "value": "CL "
+            },
+            "0.1991525423728813": {
+              "type": "string",
+              "value": "CN "
+            },
+            "0.21186440677966098": {
+              "type": "string",
+              "value": "CO "
+            },
+            "0.22033898305084743": {
+              "type": "string",
+              "value": "CR "
+            },
+            "0.22245762711864403": {
+              "type": "string",
+              "value": "CS "
+            },
+            "0.236228813559322": {
+              "type": "string",
+              "value": "CT "
+            },
+            "0.23728813559322032": {
+              "type": "string",
+              "value": "CZ "
+            },
+            "0.23834745762711862": {
+              "type": "string",
+              "value": "EN "
+            },
+            "0.24258474576271183": {
+              "type": "string",
+              "value": "FC "
+            },
+            "0.24576271186440674": {
+              "type": "string",
+              "value": "FE "
+            },
+            "0.24894067796610167": {
+              "type": "string",
+              "value": "FG "
+            },
+            "0.2542372881355932": {
+              "type": "string",
+              "value": "FI "
+            },
+            "0.2574152542372881": {
+              "type": "string",
+              "value": "FR "
+            },
+            "0.26483050847457623": {
+              "type": "string",
+              "value": "GE "
+            },
+            "0.26588983050847453": {
+              "type": "string",
+              "value": "GO "
+            },
+            "0.26694915254237284": {
+              "type": "string",
+              "value": "IM "
+            },
+            "0.27330508474576265": {
+              "type": "string",
+              "value": "LC "
+            },
+            "0.27754237288135586": {
+              "type": "string",
+              "value": "LE "
+            },
+            "0.2786016949152542": {
+              "type": "string",
+              "value": "LI "
+            },
+            "0.28389830508474573": {
+              "type": "string",
+              "value": "LO "
+            },
+            "0.28707627118644063": {
+              "type": "string",
+              "value": "LT "
+            },
+            "0.28813559322033894": {
+              "type": "string",
+              "value": "LU "
+            },
+            "0.3146186440677966": {
+              "type": "string",
+              "value": "MB "
+            },
+            "0.3156779661016949": {
+              "type": "string",
+              "value": "MC "
+            },
+            "0.3252118644067796": {
+              "type": "string",
+              "value": "ME "
+            },
+            "0.4788135593220338": {
+              "type": "string",
+              "value": "MI "
+            },
+            "0.4957627118644067": {
+              "type": "string",
+              "value": "MN "
+            },
+            "0.5095338983050847": {
+              "type": "string",
+              "value": "MO "
+            },
+            "0.5286016949152541": {
+              "type": "string",
+              "value": "NA "
+            },
+            "0.5328389830508473": {
+              "type": "string",
+              "value": "NO "
+            },
+            "0.5614406779661016": {
+              "type": "string",
+              "value": "PA "
+            },
+            "0.5635593220338982": {
+              "type": "string",
+              "value": "PC "
+            },
+            "0.573093220338983": {
+              "type": "string",
+              "value": "PD "
+            },
+            "0.5741525423728813": {
+              "type": "string",
+              "value": "PE "
+            },
+            "0.5826271186440677": {
+              "type": "string",
+              "value": "PG "
+            },
+            "0.583686440677966": {
+              "type": "string",
+              "value": "PI "
+            },
+            "0.5879237288135593": {
+              "type": "string",
+              "value": "PN "
+            },
+            "0.5889830508474575": {
+              "type": "string",
+              "value": "PO "
+            },
+            "0.5932203389830508": {
+              "type": "string",
+              "value": "PR "
+            },
+            "0.5942796610169491": {
+              "type": "string",
+              "value": "PT "
+            },
+            "0.5953389830508474": {
+              "type": "string",
+              "value": "PU "
+            },
+            "0.6122881355932203": {
+              "type": "string",
+              "value": "PV "
+            },
+            "0.6186440677966101": {
+              "type": "string",
+              "value": "RA "
+            },
+            "0.6197033898305084": {
+              "type": "string",
+              "value": "RC "
+            },
+            "0.6271186440677966": {
+              "type": "string",
+              "value": "RE "
+            },
+            "0.6313559322033898": {
+              "type": "string",
+              "value": "RG "
+            },
+            "0.6324152542372881": {
+              "type": "string",
+              "value": "RI "
+            },
+            "0.684322033898305": {
+              "type": "string",
+              "value": "RM "
+            },
+            "0.6875": {
+              "type": "string",
+              "value": "RN "
+            },
+            "0.6896186440677966": {
+              "type": "string",
+              "value": "RO "
+            },
+            "0.6938559322033898": {
+              "type": "string",
+              "value": "SA "
+            },
+            "0.6949152542372881": {
+              "type": "string",
+              "value": "SO "
+            },
+            "0.6959745762711864": {
+              "type": "string",
+              "value": "SP "
+            },
+            "0.701271186440678": {
+              "type": "string",
+              "value": "SR "
+            },
+            "0.7023305084745762": {
+              "type": "string",
+              "value": "SS "
+            },
+            "0.7033898305084746": {
+              "type": "string",
+              "value": "SV "
+            },
+            "0.7055084745762712": {
+              "type": "string",
+              "value": "TA "
+            },
+            "0.7065677966101694": {
+              "type": "string",
+              "value": "TE "
+            },
+            "0.7171610169491526": {
+              "type": "string",
+              "value": "TN "
+            },
+            "0.784957627118644": {
+              "type": "string",
+              "value": "TO "
+            },
+            "0.7891949152542374": {
+              "type": "string",
+              "value": "TP "
+            },
+            "0.7902542372881356": {
+              "type": "string",
+              "value": "TR "
+            },
+            "0.7966101694915254": {
+              "type": "string",
+              "value": "TS "
+            },
+            "0.8230932203389831": {
+              "type": "string",
+              "value": "TV "
+            },
+            "0.8305084745762712": {
+              "type": "string",
+              "value": "UD "
+            },
+            "0.8559322033898306": {
+              "type": "string",
+              "value": "VA "
+            },
+            "0.8569915254237289": {
+              "type": "string",
+              "value": "VB "
+            },
+            "0.8580508474576272": {
+              "type": "string",
+              "value": "VC "
+            },
+            "0.8845338983050848": {
+              "type": "string",
+              "value": "VE "
+            },
+            "0.9004237288135594": {
+              "type": "string",
+              "value": "VI "
+            },
+            "0.926906779661017": {
+              "type": "string",
+              "value": "VR "
+            },
+            "0.9279661016949153": {
+              "type": "string",
+              "value": "VT "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "XXX"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "   "
+        }
+      },
+      {
+        "name": "COUNTRY_CODE",
+        "type": "DECIMAL",
+        "cardinality": 286,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 3.8169741049756E10,
+          "standardDeviation": 5.893761489930687E9
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 26382218069.89
+        }
+      },
+      {
+        "name": "FEDERAL_STATE_CODE",
+        "type": "DECIMAL",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "REGION_CODE",
+        "type": "DECIMAL",
+        "cardinality": 21,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.8839556004036326": {
+              "type": "decimal",
+              "value": 0
+            },
+            "0.8869828456104943": {
+              "type": "decimal",
+              "value": 38000000002
+            },
+            "0.9344096871846619": {
+              "type": "decimal",
+              "value": 38000000004
+            },
+            "0.941473259334006": {
+              "type": "decimal",
+              "value": 38000000006
+            },
+            "0.9424823410696266": {
+              "type": "decimal",
+              "value": 38000000007
+            },
+            "0.9434914228052472": {
+              "type": "decimal",
+              "value": 38000000008
+            },
+            "0.9465186680121089": {
+              "type": "decimal",
+              "value": 38000000009
+            },
+            "0.9475277497477296": {
+              "type": "decimal",
+              "value": 38000000010
+            },
+            "0.9485368314833501": {
+              "type": "decimal",
+              "value": 38000000012
+            },
+            "0.9616548940464177": {
+              "type": "decimal",
+              "value": 38000000013
+            },
+            "0.9656912209889": {
+              "type": "decimal",
+              "value": 38000000016
+            },
+            "0.9677093844601412": {
+              "type": "decimal",
+              "value": 38000000017
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 38000000020
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "PROVINCE_CODE_NUM",
+        "type": "DECIMAL",
+        "cardinality": 111,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.904860392967942": {
+              "type": "decimal",
+              "value": 0
+            },
+            "0.9069286452947258": {
+              "type": "decimal",
+              "value": 38000000022
+            },
+            "0.9100310237849016": {
+              "type": "decimal",
+              "value": 38000000032
+            },
+            "0.9224405377456049": {
+              "type": "decimal",
+              "value": 38000000037
+            },
+            "0.9234746639089968": {
+              "type": "decimal",
+              "value": 38000000043
+            },
+            "0.9245087900723887": {
+              "type": "decimal",
+              "value": 38000000045
+            },
+            "0.9286452947259565": {
+              "type": "decimal",
+              "value": 38000000048
+            },
+            "0.9296794208893484": {
+              "type": "decimal",
+              "value": 38000000055
+            },
+            "0.9307135470527403": {
+              "type": "decimal",
+              "value": 38000000063
+            },
+            "0.9338159255429161": {
+              "type": "decimal",
+              "value": 38000000066
+            },
+            "0.9451913133402274": {
+              "type": "decimal",
+              "value": 38000000067
+            },
+            "0.9472595656670113": {
+              "type": "decimal",
+              "value": 38000000072
+            },
+            "0.9607032057911065": {
+              "type": "decimal",
+              "value": 38000000076
+            },
+            "0.9617373319544984": {
+              "type": "decimal",
+              "value": 38000000086
+            },
+            "0.9627714581178903": {
+              "type": "decimal",
+              "value": 38000000090
+            },
+            "0.9648397104446742": {
+              "type": "decimal",
+              "value": 38000000091
+            },
+            "0.9751809720785936": {
+              "type": "decimal",
+              "value": 38000000093
+            },
+            "0.9772492244053774": {
+              "type": "decimal",
+              "value": 38000000099
+            },
+            "0.9793174767321613": {
+              "type": "decimal",
+              "value": 38000000105
+            },
+            "0.9803516028955532": {
+              "type": "decimal",
+              "value": 38000000106
+            },
+            "0.9813857290589452": {
+              "type": "decimal",
+              "value": 38000000111
+            },
+            "0.9865563598759048": {
+              "type": "decimal",
+              "value": 38000000113
+            },
+            "0.9989658738366081": {
+              "type": "decimal",
+              "value": 38001340261
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 38001340263
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "MUNICIPALITY_CODE",
+        "type": "DECIMAL",
+        "cardinality": 9999,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 3.432266541392606E10,
+          "standardDeviation": 1.14621804009745E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 11398304611.98
+        }
+      },
+      {
+        "name": "DISTRICT_CODE_1",
+        "type": "DECIMAL",
+        "cardinality": 9242,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 8.726346776152135E8,
+          "standardDeviation": 5.692721684117789E9
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -10512808690.62
+        }
+      },
+      {
+        "name": "DISTRICT_CODE_2",
+        "type": "DECIMAL",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "DISTRICT_CODE_3",
+        "type": "DECIMAL",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "STREET_CODE",
+        "type": "DECIMAL",
+        "cardinality": 393271,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 1.746635707514757E10,
+          "standardDeviation": 1.8938190744295856E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -20410024413.44
+        }
+      },
+      {
+        "name": "STREET_TYPE_CODE",
+        "type": "DECIMAL",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "ADDRESS_LANGUAGE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "     "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "     "
+        }
+      },
+      {
+        "name": "ADDRESS_CARE_OF",
+        "type": "CHARACTER VARYING",
+        "cardinality": 70010,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "ADDRESS_CARE_OF",
+          "averageLength": 0.3423456551953631,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "OFFICE_COMPANY",
+        "type": "DECIMAL",
+        "cardinality": 12,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "OFFICE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 177,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "       "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "       "
+        }
+      },
+      {
+        "name": "OFFICE_POSTAL_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "          "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "          "
+        }
+      },
+      {
+        "name": "MAILBOX",
+        "type": "CHARACTER VARYING",
+        "cardinality": 84,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "          "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "          "
+        }
+      },
+      {
+        "name": "MAILBOX_POSTAL_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "          "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "          "
+        }
+      },
+      {
+        "name": "POSTAL_LOCALITY",
+        "type": "CHARACTER VARYING",
+        "cardinality": 15643,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "POSTAL_LOCALITY",
+          "averageLength": 8.714582415958942,
+          "inferredColumnCategory": "City"
+        },
+        "sample": {
+          "type": "string",
+          "value": "City"
+        }
+      },
+      {
+        "name": "POSTAL_PROVINCE_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 112,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.913491246138002": {
+              "type": "string",
+              "value": "   "
+            },
+            "0.9155509783728115": {
+              "type": "string",
+              "value": "AG "
+            },
+            "0.9165808444902162": {
+              "type": "string",
+              "value": "BA "
+            },
+            "0.9196704428424304": {
+              "type": "string",
+              "value": "BG "
+            },
+            "0.9320288362512873": {
+              "type": "string",
+              "value": "BS "
+            },
+            "0.933058702368692": {
+              "type": "string",
+              "value": "CL "
+            },
+            "0.937178166838311": {
+              "type": "string",
+              "value": "CT "
+            },
+            "0.9382080329557158": {
+              "type": "string",
+              "value": "FR "
+            },
+            "0.9392378990731205": {
+              "type": "string",
+              "value": "GE "
+            },
+            "0.9402677651905251": {
+              "type": "string",
+              "value": "LT "
+            },
+            "0.9433573635427394": {
+              "type": "string",
+              "value": "ME "
+            },
+            "0.9557157569515963": {
+              "type": "string",
+              "value": "MI "
+            },
+            "0.9577754891864058": {
+              "type": "string",
+              "value": "NA "
+            },
+            "0.972193614830072": {
+              "type": "string",
+              "value": "PA "
+            },
+            "0.9732234809474768": {
+              "type": "string",
+              "value": "RE "
+            },
+            "0.9752832131822863": {
+              "type": "string",
+              "value": "RG "
+            },
+            "0.9876416065911432": {
+              "type": "string",
+              "value": "RM "
+            },
+            "0.9897013388259526": {
+              "type": "string",
+              "value": "SR "
+            },
+            "0.9917610710607621": {
+              "type": "string",
+              "value": "TO "
+            },
+            "0.9927909371781668": {
+              "type": "string",
+              "value": "TP "
+            },
+            "0.9938208032955715": {
+              "type": "string",
+              "value": "VA "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "VE "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "   "
+        }
+      },
+      {
+        "name": "CORRESPONDENCE_CHANNEL",
+        "type": "CHARACTER VARYING",
+        "cardinality": 5,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.913913913913914": {
+              "type": "string",
+              "value": "01"
+            },
+            "0.995995995995996": {
+              "type": "string",
+              "value": "02"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "04"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "01"
+        }
+      },
+      {
+        "name": "ADDRESS_STATE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "  "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "  "
+        }
+      },
+      {
+        "name": "NORMALIZED_FLAG",
+        "type": "CHARACTER VARYING",
+        "cardinality": 5,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.3777555110220441": {
+              "type": "string",
+              "value": " "
+            },
+            "0.49198396793587174": {
+              "type": "string",
+              "value": "A"
+            },
+            "0.5410821643286573": {
+              "type": "string",
+              "value": "N"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "S"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "NORMALIZED_CODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 59,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.8270980788675429": {
+              "type": "string",
+              "value": "   "
+            },
+            "0.9373104145601617": {
+              "type": "string",
+              "value": "000"
+            },
+            "0.9383215369059655": {
+              "type": "string",
+              "value": "307"
+            },
+            "0.9393326592517695": {
+              "type": "string",
+              "value": "312"
+            },
+            "0.9403437815975733": {
+              "type": "string",
+              "value": "335"
+            },
+            "0.9555106167846309": {
+              "type": "string",
+              "value": "399"
+            },
+            "0.9565217391304347": {
+              "type": "string",
+              "value": "782"
+            },
+            "0.9575328614762386": {
+              "type": "string",
+              "value": "791"
+            },
+            "0.967644084934277": {
+              "type": "string",
+              "value": "804"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "883"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "   "
+        }
+      },
+      {
+        "name": "FORCED_DATA_FLAG",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "CENSUS_DATE",
+        "type": "DECIMAL",
+        "cardinality": 17486,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 1.9995793833357237E7,
+          "standardDeviation": 167410.55917918528
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 19660972.71
+        }
+      },
+      {
+        "name": "END_DATE",
+        "type": "DECIMAL",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 0
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "VALIDITY_DATE",
+        "type": "DECIMAL",
+        "cardinality": 14119,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.010725385433738E7,
+          "standardDeviation": 69376.75431115238
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 19968500.35
+        }
+      },
+      {
+        "name": "VALIDITY_TIME",
+        "type": "DECIMAL",
+        "cardinality": 3792214,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 1.3834119020923947E11,
+          "standardDeviation": 5.216482108886556E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 34011548031.51
+        }
+      },
+      {
+        "name": "ROW_STATUS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "0"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "0"
+        }
+      },
+      {
+        "name": "EXECUTING_COMPANY",
+        "type": "DECIMAL",
+        "cardinality": 13,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.8450704225352111": {
+              "type": "decimal",
+              "value": 1
+            },
+            "0.8943661971830985": {
+              "type": "decimal",
+              "value": 23
+            },
+            "0.9014084507042253": {
+              "type": "decimal",
+              "value": 47
+            },
+            "0.9134808853118711": {
+              "type": "decimal",
+              "value": 52
+            },
+            "0.9275653923541247": {
+              "type": "decimal",
+              "value": 61
+            },
+            "0.9688128772635815": {
+              "type": "decimal",
+              "value": 62
+            },
+            "0.982897384305835": {
+              "type": "decimal",
+              "value": 83
+            },
+            "0.9839034205231388": {
+              "type": "decimal",
+              "value": 84
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 86
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "EXECUTING_BRANCH",
+        "type": "CHARACTER VARYING",
+        "cardinality": 8803,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "EXECUTING_BRANCH",
+          "averageLength": 4.9908625924964385,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "OPERATOR",
+        "type": "CHARACTER VARYING",
+        "cardinality": 74834,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "OPERATOR",
+          "averageLength": 9.52630366371242,
+          "inferredColumnCategory": "Operatore"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Operatore"
+        }
+      }
+    ],
+    "table": "EGAAAQV",
+    "name": "address",
+    "customer": false
+  },
+  "email": {
+    "fields": [
+      {
+        "name": "BANK",
+        "type": "DECIMAL",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "decimal",
+              "value": 1
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "CUSTOMER_ID",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1689531,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "CUSTOMER_ID",
+          "averageLength": 16.0,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "EMAIL_ID",
+        "type": "DECIMAL",
+        "cardinality": 1837996,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 3.9435050476598706E12,
+          "standardDeviation": 1.279770948128813E13
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -21651913914916.39
+        }
+      },
+      {
+        "name": "EMAIL_TYPE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 4,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.8468468468468469": {
+              "type": "string",
+              "value": "GENEM"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "PECEM"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "GENEM"
+        }
+      },
+      {
+        "name": "EMAIL_ADDRESS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 102389,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "EMAIL_ADDRESS",
+          "averageLength": 41.33779820027221,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "EMAIL_STATUS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 7,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.8886659979939819": {
+              "type": "string",
+              "value": "  "
+            },
+            "0.9699097291875627": {
+              "type": "string",
+              "value": "01"
+            },
+            "0.9859578736208626": {
+              "type": "string",
+              "value": "02"
+            },
+            "0.9869608826479438": {
+              "type": "string",
+              "value": "03"
+            },
+            "0.9909729187562688": {
+              "type": "string",
+              "value": "04"
+            },
+            "0.9919759277833501": {
+              "type": "string",
+              "value": "05"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "06"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "  "
+        }
+      },
+      {
+        "name": "EMAIL_NOTES",
+        "type": "CHARACTER VARYING",
+        "cardinality": 19,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.9739478957915831": {
+              "type": "string",
+              "value": ""
+            },
+            "0.9839679358717435": {
+              "type": "string",
+              "value": "sluxwxvkiro"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "01"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "FORCED_DATA_FLAG",
+        "type": "CHARACTER VARYING",
+        "cardinality": 3,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": " "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "EMAIL_USAGE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 8,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.719438877755511": {
+              "type": "string",
+              "value": " "
+            },
+            "0.9478957915831663": {
+              "type": "string",
+              "value": "B"
+            },
+            "1.0": {
+              "type": "string",
+              "value": "C"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      },
+      {
+        "name": "EMAIL_USAGE_MODE",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "     "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "     "
+        }
+      },
+      {
+        "name": "EMAIL_USAGE_PROOF",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "     "
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "     "
+        }
+      },
+      {
+        "name": "EMAIL_USAGE_DATE",
+        "type": "DECIMAL",
+        "cardinality": 703,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 183447.79704810696,
+          "standardDeviation": 1915171.7723264182
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -3646895.75
+        }
+      },
+      {
+        "name": "EMAIL_DISPLAY_ORDER",
+        "type": "DECIMAL",
+        "cardinality": 15,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.9769076305220883": {
+              "type": "decimal",
+              "value": 0
+            },
+            "0.9829317269076305": {
+              "type": "decimal",
+              "value": 1
+            },
+            "0.9949799196787149": {
+              "type": "decimal",
+              "value": 2
+            },
+            "0.998995983935743": {
+              "type": "decimal",
+              "value": 3
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 4
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 0
+        }
+      },
+      {
+        "name": "CENSUS_DATE",
+        "type": "DECIMAL",
+        "cardinality": 7291,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.014504738556464E7,
+          "standardDeviation": 35658.19730090123
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 20073730.99
+        }
+      },
+      {
+        "name": "VALIDITY_DATE",
+        "type": "DECIMAL",
+        "cardinality": 7025,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 2.0175289409728017E7,
+          "standardDeviation": 41514.062060342876
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 20092261.29
+        }
+      },
+      {
+        "name": "VALIDITY_TIME",
+        "type": "DECIMAL",
+        "cardinality": 1199674,
+        "probabilityDistribution": {
+          "type": "uniform",
+          "mean": 9.384021005339632E10,
+          "standardDeviation": 7.380206431404211E10
+        },
+        "sample": {
+          "type": "decimal",
+          "value": -53763918574.69
+        }
+      },
+      {
+        "name": "ROW_STATUS",
+        "type": "CHARACTER VARYING",
+        "cardinality": 1,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "1.0": {
+              "type": "string",
+              "value": "0"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": "0"
+        }
+      },
+      {
+        "name": "EXECUTING_COMPANY",
+        "type": "DECIMAL",
+        "cardinality": 10,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.966867469879518": {
+              "type": "decimal",
+              "value": 1
+            },
+            "0.9789156626506024": {
+              "type": "decimal",
+              "value": 23
+            },
+            "0.9869477911646586": {
+              "type": "decimal",
+              "value": 52
+            },
+            "0.9939759036144579": {
+              "type": "decimal",
+              "value": 62
+            },
+            "1.0": {
+              "type": "decimal",
+              "value": 83
+            }
+          }
+        },
+        "sample": {
+          "type": "decimal",
+          "value": 1
+        }
+      },
+      {
+        "name": "EXECUTING_BRANCH",
+        "type": "CHARACTER VARYING",
+        "cardinality": 6753,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "EXECUTING_BRANCH",
+          "averageLength": 4.992963523471422,
+          "inferredColumnCategory": ""
+        },
+        "sample": {
+          "type": "string",
+          "value": ""
+        }
+      },
+      {
+        "name": "OPERATOR",
+        "type": "CHARACTER VARYING",
+        "cardinality": 123471,
+        "probabilityDistribution": {
+          "type": "median",
+          "columnName": "OPERATOR",
+          "averageLength": 10.793463774249595,
+          "inferredColumnCategory": "Operatore"
+        },
+        "sample": {
+          "type": "string",
+          "value": "Operatore"
+        }
+      },
+      {
+        "name": "FLAG_A",
+        "type": "CHARACTER VARYING",
+        "cardinality": 2,
+        "probabilityDistribution": {
+          "type": "histogram",
+          "histogramDistribution": {
+            "0.91991991991992": {
+              "type": "string",
+              "value": " "
+            },
+            "1.0": {
+              "type": "string",
+              "value": "N"
+            }
+          }
+        },
+        "sample": {
+          "type": "string",
+          "value": " "
+        }
+      }
+    ],
+    "table": "EGAAAQM",
+    "name": "email",
+    "customer": false
+  }
+}

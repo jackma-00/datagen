@@ -1,0 +1,311 @@
+{
+  "type": "struct",
+  "fields": [
+    {
+      "name": "BANK",
+      "type": "decimal(5,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "CUSTOMER_ID",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ADDRESS_ID",
+      "type": "decimal(17,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ADDRESS_TYPE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STREET_TYPE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STREET_NAME",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "HISTORIC_HOUSE_NUMBER",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "HOUSE_NUMBER",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ADDRESS_COMPLEMENT",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "POSTAL_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "COUNTRY",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "FEDERAL_STATE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "REGION",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "PROVINCE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "MUNICIPALITY",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "DISTRICT_1",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "DISTRICT_2",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "DISTRICT_3",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "PROVINCE_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "COUNTRY_CODE",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "FEDERAL_STATE_CODE",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "REGION_CODE",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "PROVINCE_CODE_NUM",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "MUNICIPALITY_CODE",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "DISTRICT_CODE_1",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "DISTRICT_CODE_2",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "DISTRICT_CODE_3",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STREET_CODE",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "STREET_TYPE_CODE",
+      "type": "decimal(11,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ADDRESS_LANGUAGE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ADDRESS_CARE_OF",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "OFFICE_COMPANY",
+      "type": "decimal(5,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "OFFICE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "OFFICE_POSTAL_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "MAILBOX",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "MAILBOX_POSTAL_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "POSTAL_LOCALITY",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "POSTAL_PROVINCE_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "CORRESPONDENCE_CHANNEL",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ADDRESS_STATE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "NORMALIZED_FLAG",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "NORMALIZED_CODE",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "FORCED_DATA_FLAG",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "CENSUS_DATE",
+      "type": "decimal(8,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "END_DATE",
+      "type": "decimal(8,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "VALIDITY_DATE",
+      "type": "decimal(8,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "VALIDITY_TIME",
+      "type": "decimal(12,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "ROW_STATUS",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "EXECUTING_COMPANY",
+      "type": "decimal(5,0)",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "EXECUTING_BRANCH",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "OPERATOR",
+      "type": "string",
+      "nullable": true,
+      "metadata": {}
+    }
+  ]
+}
